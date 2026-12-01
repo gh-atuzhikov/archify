@@ -4,7 +4,7 @@ The public website is an independent Astro + React + TypeScript project in this 
 
 ## Development
 
-Use Node.js 22.12 or newer (CI uses Node 22).
+Use Node.js 22.23.4 or newer (CI uses Node 22), as required by Astro.
 
 ```sh
 cd website
